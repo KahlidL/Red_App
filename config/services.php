@@ -35,4 +35,9 @@ return [
         ],
     ],
 
+    'contactos_app' => [
+        'base_url' => env('CONTACTOS_APP_URL', 'http://localhost:8001'),
+        'token' => env('CONTACTOS_APP_TOKEN', 'secret-token'),
+    ],
+
 ];

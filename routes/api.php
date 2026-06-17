@@ -8,4 +8,9 @@ Route::get('/user', function (Request $request) {
     return $request->user();
 })->middleware('auth:sanctum');
 
-Route::apiResource('users', UserController::class);
+Route::apiResource('users', UserController::class)
+    ->names(['api.users']);
+
+use App\Http\Controllers\Api\ContactoController;
+
+Route::apiResource('contactos', ContactoController::class);
